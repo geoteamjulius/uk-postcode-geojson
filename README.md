@@ -8,7 +8,7 @@ Borders of 2,683 postcode districts (M1, EH12, SW1) and 121 postcode areas (M, E
 |---|---|
 | [`uk-postcode-districts.geojson`](uk-postcode-districts.geojson) | 2,683 districts, real coordinates (WGS 84), 3.5 MB. Properties: `district`, `area`, `area_name`, `places` |
 | [`uk-postcode-areas.geojson`](uk-postcode-areas.geojson) | 121 areas, 573 KB. Properties: `area`, `name` |
-| [`uk-postcode-districts.csv`](uk-postcode-districts.csv) | `district`, `area`, `area_name`, `places`, `postcodes` (how many are in use) |
+| [`uk-postcode-districts.csv`](uk-postcode-districts.csv) | `district`, `area`, `area_name`, `places`, `postcodes` (how many are in use), `councils` (every council with at least 5% of the postcodes of the district, largest first; October 2026) |
 | [`uk-postcode-area-map.svg`](uk-postcode-area-map.svg) | Blank map of areas, each a shape with an id such as `postcode-SW` |
 | [`uk-postcode-area-map-labelled.svg`](uk-postcode-area-map-labelled.svg) | The same with letters |
 
