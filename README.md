@@ -27,7 +27,7 @@ area("EH12 9DN");      // "EH"
 Colour the districts in Leaflet:
 
 ```js
-const url = "https://cdn.jsdelivr.net/gh/geoteamjulius/uk-postcode-geojson@v1.0.0/uk-postcode-districts.geojson";
+const url = "https://cdn.jsdelivr.net/gh/geoteamjulius/uk-postcode-geojson@v1.0.1/uk-postcode-districts.geojson";
 const sales = { M1: 120, SW1: 80 };
 const districts = await (await fetch(url)).json();
 L.geoJSON(districts, {
@@ -48,6 +48,7 @@ As a check, one postcode in fifty (35,219) was left out of the drawing. Of those
 - Northern Ireland is one area, BT, in the areas file. It has no districts, because its postcodes are not in the open list.
 - Districts of a single company or sorting office, such as BS99 or LS98, are not drawn.
 - Jersey, Guernsey and the Isle of Man are not included.
+- Outlines follow the GeoJSON standard (RFC 7946: outer rings counterclockwise). `d3.geoPath` with a geographic projection expects the opposite order, so run the file through [`@turf/rewind`](https://www.npmjs.com/package/@turf/rewind) with `{ reverse: true }` first. Leaflet, Mapbox, MapLibre, QGIS and PostGIS need no change.
 - Borders are simplified. To look up a single postcode, use Code-Point Open itself, not a point-in-polygon test.
 
 ## Licence and credit
