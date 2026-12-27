@@ -27,7 +27,7 @@ area("EH12 9DN");      // "EH"
 Colour the districts in Leaflet:
 
 ```js
-const url = "https://cdn.jsdelivr.net/gh/geoteamjulius/uk-postcode-geojson@v1.0.1/uk-postcode-districts.geojson";
+const url = "https://cdn.jsdelivr.net/gh/geoteamjulius/uk-postcode-geojson@v1.0.3/uk-postcode-districts.geojson";
 const sales = { M1: 120, SW1: 80 };
 const districts = await (await fetch(url)).json();
 L.geoJSON(districts, {
